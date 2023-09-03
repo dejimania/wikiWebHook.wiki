@@ -8,3 +8,5 @@ Some of the reasons why email might bounce are: Incorrect / fake email address, 
 2. We shall Segment our mailing list based on demographics, interests, preferences, and others. Doing so will allow us to personalize our content, making emails we sent out as relevant and engaging to users/ subscribers as possible.
 
 3. We have process in place to scrutinize our mailing list to identify contacts / subscribers who are no longer interested in receiving our mails / messages and purge such email address from our mailing list. This we believe will lowers potential spam complaints because of messages we send to contacts who are not interested in engaging with our emails.
+
+Testing Webhook
