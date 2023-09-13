@@ -10,3 +10,16 @@ Some of the reasons why email might bounce are: Incorrect / fake email address, 
 3. We have process in place to scrutinize our mailing list to identify contacts / subscribers who are no longer interested in receiving our mails / messages and purge such email address from our mailing list. This we believe will lowers potential spam complaints because of messages we send to contacts who are not interested in engaging with our emails.
 
 Testing Webhook
+
+```mermaid
+   stateDiagram
+   direction LR
+   [*] --> Waiting
+   Waiting --> Processing
+   Processing --> Successful
+   state Processing {
+     direction LR
+     Incomplete --> Complete
+   }
+   Processing --> Failed
+```
